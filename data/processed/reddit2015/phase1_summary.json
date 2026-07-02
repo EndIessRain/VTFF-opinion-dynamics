@@ -1,0 +1,10 @@
+{
+  "n": 4499,
+  "m": 26535,
+  "avg_degree": 11.795954656590354,
+  "density": 0.0026224888076012347,
+  "lcc_ratio": 1.0,
+  "attempt_mode": "expanded",
+  "attempt_top_k": 4500,
+  "attempt_min_w": 1
+}
