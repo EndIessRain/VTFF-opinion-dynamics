@@ -1,0 +1,33 @@
+{
+  "seed": 0,
+  "confidence_floor": 0.7,
+  "stance_rows": 16044,
+  "stance_users": 8022,
+  "network_rows": 1676895,
+  "network_columns": [
+    "SourceUserId",
+    "TargetUserId",
+    "InteractionType",
+    "Count"
+  ],
+  "timestamp_columns": [],
+  "interaction_rows": {
+    "Like": 991317,
+    "Repost": 525080,
+    "Quote": 160498
+  },
+  "main": {
+    "nodes": 7752,
+    "edges": 494808,
+    "mean_degree": 127.6594427244582,
+    "gamma": 5.585100619195046,
+    "initial_variance": 0.029027642058633157
+  },
+  "with_like": {
+    "nodes": 7959,
+    "edges": 917288,
+    "mean_degree": 230.5033295640156,
+    "gamma": 10.08452066842568,
+    "initial_variance": 0.029978273213415084
+  }
+}

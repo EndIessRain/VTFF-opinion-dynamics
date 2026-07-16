@@ -1,0 +1,8 @@
+{
+  "mean_abs_dq_new_edges": 0.33052413347211457,
+  "mean_abs_dq_dissolved": 0.33957748991269926,
+  "mean_abs_dq_survived": 0.33871074156544784,
+  "n_new": 240065,
+  "n_dissolved": 206944,
+  "n_survived": 96460
+}

@@ -1,0 +1,5 @@
+model,dataset,gl_ratio_meso,gl_ratio_components,centrist_mass_040_060,init_centrist_mass_040_060,bimodal_rate,t0_mean,t0_cv,n_communities,source
+VTFF,reddit2016,9.68,9.59,0.164,,1.0,165.0,0.30424242424242426,2.7,recomputed_full_B p_cut=1.0
+VTFF,reddit2015,,1.12,,,0.0,,,1.1,manuscript Table 1 (fission 1/20 seeds)
+VTFF,covid,,78.89,,,1.0,40.0,0.0,2.0,manuscript Table 1
+VTFF,synthetic_hk,60.66,60.59,0.0028,,1.0,46.5,0.15612903225806452,2.0,recomputed_full_B p_cut=1.0

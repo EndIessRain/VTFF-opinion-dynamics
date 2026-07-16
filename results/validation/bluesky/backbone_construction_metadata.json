@@ -1,0 +1,43 @@
+{
+  "bluesky2024_backbone": {
+    "N": 7752,
+    "E": 60064,
+    "mean_degree": 15.496388028895769,
+    "LCC_fraction": 1.0,
+    "stance_coverage": 0.9663425579655947,
+    "construction": "top_k_union",
+    "k": 9,
+    "gamma": 0.6779669762641899,
+    "interaction_types": [
+      "Quote",
+      "Repost"
+    ],
+    "gate_met": true,
+    "status": "ready",
+    "nodes": 7752,
+    "edges": 60064,
+    "initial_variance": 0.029027642058633157,
+    "processed_dir": "data/processed/bluesky2024_backbone"
+  },
+  "bluesky2024_like_backbone": {
+    "N": 7959,
+    "E": 57122,
+    "mean_degree": 14.354064580977509,
+    "LCC_fraction": 1.0,
+    "stance_coverage": 0.9921465968586387,
+    "construction": "top_k_union",
+    "k": 8,
+    "gamma": 0.627990325417766,
+    "interaction_types": [
+      "Like",
+      "Quote",
+      "Repost"
+    ],
+    "gate_met": true,
+    "status": "ready",
+    "nodes": 7959,
+    "edges": 57122,
+    "initial_variance": 0.029978273213415084,
+    "processed_dir": "data/processed/bluesky2024_like_backbone"
+  }
+}

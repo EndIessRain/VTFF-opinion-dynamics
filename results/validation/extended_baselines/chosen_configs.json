@@ -1,0 +1,4 @@
+{
+  "Baumann": "{\"alpha\": 0.05, \"coupling\": 1.0}",
+  "Sasahara": "{\"epsilon\": 0.3, \"mode\": \"random\", \"q\": 0.1}"
+}

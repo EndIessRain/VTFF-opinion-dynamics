@@ -1,0 +1,13 @@
+model,dataset,config,gl_meso_valid,sig_bimodal,sig_gl_meso,sig_vacuum,sig_discrete_t0,gl_meso_mean,bimodal_rate,centrist_terminal,centrist_initial,t0_cv
+Baumann,covid,"{""alpha"": 0.05, ""coupling"": 1.0}",True,False,False,False,False,2.1533085744465492e-58,0.0,0.0,0.2636103151862464,
+Baumann,reddit2015,"{""alpha"": 0.05, ""coupling"": 1.0}",True,False,False,False,False,1.0190225774197597,0.0,0.0,0.929984440986886,
+Baumann,reddit2016,"{""alpha"": 0.05, ""coupling"": 1.0}",True,False,False,False,False,1.023115487936643,0.0,0.0,0.3758613025116692,
+Baumann,synthetic_hk,"{""alpha"": 0.05, ""coupling"": 1.0}",True,False,False,False,False,4.233690528386644e-15,0.0,0.0,0.37685,
+FJ,covid,{},False,False,False,False,False,1.050062535731869,0.0,0.5931232091690545,0.3595988538681948,
+FJ,reddit2015,{},False,False,False,False,False,1.0939649006975791,0.0,0.733718604134252,0.929984440986886,
+FJ,reddit2016,{},False,False,False,False,False,1.020960491231614,0.0,0.8388530784618804,0.6825961324738831,
+FJ,synthetic_hk,{},False,False,False,False,False,1.0252354375171866,0.0,0.7794000000000001,0.49854999999999994,
+Sasahara,covid,"{""epsilon"": 0.3, ""mode"": ""random"", ""q"": 0.1}",False,False,False,False,False,59.56967891075573,0.0,0.9986568767908309,0.3595988538681948,0.0
+Sasahara,reddit2015,"{""epsilon"": 0.3, ""mode"": ""random"", ""q"": 0.1}",False,False,False,False,False,10230.55745529251,0.0,0.9299844409868859,0.9299844409868859,0.0
+Sasahara,reddit2016,"{""epsilon"": 0.3, ""mode"": ""random"", ""q"": 0.1}",False,False,False,False,False,892.5353927572854,0.0,0.9815625694598802,0.682596132473883,0.20272447411168046
+Sasahara,synthetic_hk,"{""epsilon"": 0.3, ""mode"": ""random"", ""q"": 0.1}",False,False,False,False,False,5684.259961197324,0.0,0.9417500000000001,0.49855,0.07579891449151828

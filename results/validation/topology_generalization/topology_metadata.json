@@ -1,0 +1,20 @@
+{
+  "polblogs": {
+    "N": 1222,
+    "E": 16714,
+    "mean_degree": 27.355155482815057,
+    "processed_dir": "data/processed/topology_generalization/polblogs"
+  },
+  "ego_facebook": {
+    "N": 4039,
+    "E": 88234,
+    "mean_degree": 43.69101262688784,
+    "processed_dir": "data/processed/topology_generalization/ego_facebook"
+  },
+  "lastfm_asia": {
+    "N": 7624,
+    "E": 27806,
+    "mean_degree": 7.2943336831059815,
+    "processed_dir": "data/processed/topology_generalization/lastfm_asia"
+  }
+}
