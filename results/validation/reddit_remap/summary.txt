@@ -1,0 +1,27 @@
+Reddit 2015 vs 2016, common opinion mapping, gamma = 0.55, 500 steps
+
+VTFF fission per dataset (fission = t0 recorded):
+    reddit2015_remap: 0/20 split   init var 0.0064   t0 nan   G/L(comp) 1.00   G/L(meso) 1.05   communities 1.00
+    reddit2016_remap: 20/20 split   init var 0.0101   t0 139.5   G/L(comp) 7.66   G/L(meso) 7.74   communities 2.60
+          reddit2016: 20/20 split   init var 0.0100   t0 165.0   G/L(comp) 9.59   G/L(meso) 9.66   communities 2.70
+
+Four-signature checklist (count of passed signatures):
+    reddit2015_remap         Baumann: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1.02
+    reddit2015_remap              DW: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1.01
+    reddit2015_remap              FJ: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1.09
+    reddit2015_remap              HK: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1.00
+    reddit2015_remap              HN: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 11.40
+    reddit2015_remap              KB: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 22.95
+    reddit2015_remap        Sasahara: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 526.32
+    reddit2015_remap  Sasahara+field: 1/4   (t0 False, G/L True, bimodal False, vacuum False)   G/L meso 42.31
+    reddit2015_remap            VTFF: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1.05
+          reddit2016            VTFF: 4/4   (t0 True, G/L True, bimodal True, vacuum True)   G/L meso 9.66
+    reddit2016_remap         Baumann: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1.02
+    reddit2016_remap              DW: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1.00
+    reddit2016_remap              FJ: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1.05
+    reddit2016_remap              HK: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1.01
+    reddit2016_remap              HN: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 11.11
+    reddit2016_remap              KB: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 48.50
+    reddit2016_remap        Sasahara: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1392.15
+    reddit2016_remap  Sasahara+field: 1/4   (t0 False, G/L True, bimodal False, vacuum False)   G/L meso 37.36
+    reddit2016_remap            VTFF: 4/4   (t0 True, G/L True, bimodal True, vacuum True)   G/L meso 7.74

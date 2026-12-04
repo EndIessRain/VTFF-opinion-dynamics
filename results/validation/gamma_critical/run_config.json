@@ -1,0 +1,40 @@
+{
+  "workers": 20,
+  "blocks": "E,T,H,S",
+  "networks": "reddit2015R,reddit2016,covid,bluesky_bb,hk_k4,hk_k8,hk_k16,hk_k32,er_k8,ws_k8,polblogs",
+  "stage": "all",
+  "gmin": 0.05,
+  "gmax": 1.2,
+  "coarse_step": 0.05,
+  "fine_step": 0.01,
+  "seeds1": 4,
+  "seeds2": 12,
+  "quick": false,
+  "out": "F:\\StudyFiles\\Paper\\VTFF-opinion-dynamics\\outputs\\gamma_critical",
+  "dry_run": false,
+  "steps": 500,
+  "BASE": {
+    "p_media": 0.4,
+    "G_signal": [
+      0.1,
+      0.9
+    ],
+    "lambda_tanh": 5.0,
+    "sigma_th": 0.07
+  },
+  "MODEL_KW": {
+    "epsilon": 0.5,
+    "mu": 0.3,
+    "fission_interval": 10,
+    "min_cluster_size": 15,
+    "refractory_steps": 0,
+    "split_method": "kmeans"
+  },
+  "remap": [
+    0.4897,
+    0.1933,
+    0.0639,
+    20260926
+  ],
+  "n_conditions": 77
+}

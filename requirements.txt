@@ -1,16 +1,20 @@
-numpy>=2.0,<2.1
-pandas>=2.3,<2.4
-networkx>=3.2,<3.3
-scipy>=1.13,<1.14
-scikit-learn>=1.6,<1.7
-matplotlib>=3.9,<3.10
-tqdm>=4.67,<5
-joblib>=1.5,<2
-pillow>=11,<12
-statsmodels>=0.14,<0.15
-pygam>=0.9,<0.11
-python-igraph>=0.11,<2
-diptest>=0.9,<1
-psutil>=5.9,<8
-pyarrow>=15,<22
-tabulate>=0.9,<1
+# Reference environment: conda env "vtff_env", Python 3.9.25 (Windows 10/11, x86-64).
+# Versions are pinned to that environment. See environment.yml.
+#
+# Do NOT install python-louvain ("community"). src/vtff/classical_models.py uses it
+# when present and otherwise computes community metrics on connected components;
+# the archived results were produced without it.
+numpy==2.0.1
+scipy==1.13.1
+pandas==2.3.3
+networkx==3.2.1
+scikit-learn==1.6.1
+statsmodels==0.14.6
+igraph==1.0.0
+diptest==0.11.0
+pygam==0.10.1
+piecewise-regression==1.5.0
+pyarrow==21.0.0
+psutil==7.2.2
+tqdm==4.67.1
+matplotlib==3.9.2

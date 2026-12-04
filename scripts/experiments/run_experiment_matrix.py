@@ -98,6 +98,14 @@ VTFF_PARAMS_BY_DATASET = {
         "tau_struct": 10,
         "G_signal": [0.1, 0.9],
     },
+    "bluesky2024_backbone": {
+        "gamma": 0.6779669762641899,  # density-normalized: 0.35 * (15.496/8.0)
+        "sigma_th": 0.07,
+        "lambda_tanh": 5.0,
+        "p_media": 0.4,
+        "tau_struct": 10,
+        "G_signal": [0.1, 0.9],
+    },
 }
 
 # Dataset paths
@@ -113,6 +121,10 @@ DATASET_PATHS = {
     "covid": {
         "nodes": REPO_ROOT / "data" / "processed" / "covid" / "nodes.csv",
         "edges": REPO_ROOT / "data" / "processed" / "covid" / "edges.csv",
+    },
+    "bluesky2024_backbone": {
+        "nodes": REPO_ROOT / "data" / "processed" / "bluesky2024_backbone" / "nodes.csv",
+        "edges": REPO_ROOT / "data" / "processed" / "bluesky2024_backbone" / "edges.csv",
     },
 }
 

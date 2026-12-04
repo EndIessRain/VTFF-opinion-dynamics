@@ -18,7 +18,7 @@ This document maps the manuscript's added validation claims to the smallest publ
 - Raw SNAP Reddit TSV files are downloaded from SNAP and placed in `data/raw/reddit/`. They are excluded from Git.
 - Raw POLITISKY24 parquet files remain at the source repository. The included processed tables remap users to local identifiers.
 - The topology downloader records source URLs and hashes. Processed largest-connected-component edge lists are included because they are the exact simulation inputs.
-- No follow-list snapshot, account mapping, salt, profile text, or post text is part of this package.
+- No account mapping, profile text, or post text is part of this package.
 
 ## Result conventions
 

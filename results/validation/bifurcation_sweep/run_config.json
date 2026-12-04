@@ -1,0 +1,20 @@
+{
+  "N_AGENTS": 1000,
+  "GAMMA": 0.2,
+  "LAMBDA_TANH": 5.0,
+  "SIGMA_TH": 0.06,
+  "P_MEDIA": 0.3,
+  "G_SIGNAL": [
+    0.1,
+    0.9
+  ],
+  "T_MAX": 500,
+  "SEED_START": 1000,
+  "SAMPLE_EVERY": 10,
+  "n_runs": 1000,
+  "seeds": [
+    1000,
+    1999
+  ],
+  "model": "src/vtff_legacy/model_refactored.py"
+}

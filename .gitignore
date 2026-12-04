@@ -22,3 +22,50 @@ external_data/
 
 data/raw/
 results/full/
+
+# Figures and plotting code are not part of the public package (2026-10-05)
+figures/
+*.png
+*.pdf
+*.svg
+*.jpg
+*.jpeg
+scripts/experiments/temporal_validation/plot_temporal_results.py
+scripts/experiments/extended_baselines/plot_baseline_results.py
+
+# Local-only material (2026-10-05)
+archive/
+scripts/experiments/survey_validation/
+*.xlsx
+
+# Exact duplicates of results/matrix/reddit2016_DW and reddit2016_HK
+results/matrix/2016_DW/
+results/matrix/2016_HK/
+
+# Not needed for the manuscript results (2026-10-05; kept locally)
+# Reddit 2015 with the superseded opinion mapping (the paper uses results/validation/reddit_remap)
+results/matrix/reddit2015_*/
+# Copies of files kept under results/summary
+results/matrix/asymmetric_signal/
+results/matrix/phase_diagram/
+results/matrix/reconnect_ablation/
+results/matrix/size_scaling/
+results/summary/split_rule_controls.csv
+# Copy of results/legacy/fig4_scaling/Result_Gamma0.22_...
+results/legacy/phase_sweep/Result_Gamma0.22_*
+# Superseded or unused
+results/summary/alpha_scaling_raw_t0.csv
+results/summary/alpha_sensitivity.csv
+results/summary/result_provenance_ledger.csv
+results/summary/reddit2016_gamma_sweep.csv
+scripts/experiments/run_reddit2016_gamma_sweep.py
+scripts/experiments/reddit_remap/run_reddit_swap.py
+scripts/data/realdata/phase3_simulate_real_network.py
+scripts/data/realdata/run_phase3_wrapper.py
+scripts/experiments/temporal_validation/build_reddit_panel.py
+results/validation/bifurcation_sweep/*_200_unseeded_topology.*
+results/validation/bifurcation_sweep/run_log.txt
+docs/PRE_RELEASE_NOTES.md
+# Internal notes
+论文正文实验图表数据来源与复现审计.md
+docs/仓库整理记录.md

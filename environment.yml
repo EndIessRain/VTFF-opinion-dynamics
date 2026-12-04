@@ -1,0 +1,12 @@
+# Reference environment for all analyses (conda env "vtff_env").
+#   conda env create -f environment.yml
+#   conda activate vtff_env
+# Package versions are pinned in requirements.txt.
+name: vtff_env
+channels:
+  - defaults   # Python 3.9.25 came from repo.anaconda.com/pkgs/main
+dependencies:
+  - python=3.9.25
+  - pip
+  - pip:
+      - -r requirements.txt

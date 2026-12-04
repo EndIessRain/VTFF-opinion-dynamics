@@ -1,0 +1,54 @@
+gamma_c analysis (horizon = 500 steps)
+============================================================
+conditions: 77   with a finite gamma50: 77
+censored above range: 0   splitting at every gamma: 0
+
+1) gamma50 vs V0 within each network (block T): gamma50 = A * V0^(-alpha)
+             er_k8: A=0.125  alpha=0.104  R2=0.874   <k>=8.1  C=0.01  N=1000
+            hk_k16: A=0.091  alpha=0.168  R2=0.920   <k>=15.8  C=0.13  N=1000
+            hk_k32: A=0.110  alpha=0.157  R2=0.902   <k>=31.2  C=0.13  N=1000
+             hk_k4: A=0.038  alpha=0.208  R2=0.787   <k>=4.0  C=0.23  N=1000
+             hk_k8: A=0.076  alpha=0.158  R2=0.916   <k>=8.0  C=0.15  N=1000
+          polblogs: A=0.086  alpha=0.148  R2=0.944   <k>=27.4  C=0.32  N=1222
+             ws_k8: A=0.053  alpha=0.105  R2=0.972   <k>=8.0  C=0.47  N=1000
+  pooled: A=0.077 alpha=0.150 R2=0.094  (alpha = 1 would be an exact inverse proportion)
+
+2) Which network features shift gamma50 at equal V0? (block T, pooled OLS)
+  log(gamma50) ~ log_V0 + log_mean_degree + clustering + degree_cv + log_N
+  n=49  R2=0.971
+                     const = -7.2533  (se 1.3517, t -5.4)
+                    log_V0 = -0.1495  (se 0.0127, t -11.8)
+           log_mean_degree = +0.2907  (se 0.0170, t +17.1)
+                clustering = -1.9207  (se 0.0795, t -24.2)
+                 degree_cv = -0.0969  (se 0.0236, t -4.1)
+                     log_N = +0.6441  (se 0.2009, t +3.2)
+  alternative: log(gamma50) ~ log(sigma_th - V0) + log_mean_degree + clustering + degree_cv + log_N
+  n=49  R2=0.978
+                     const = -5.6875  (se 1.1749, t -4.8)
+        log(sigma_th - V0) = +0.2857  (se 0.0203, t +14.1)
+           log_mean_degree = +0.2907  (se 0.0148, t +19.7)
+                clustering = -1.9207  (se 0.0690, t -27.8)
+                 degree_cv = -0.0969  (se 0.0204, t -4.7)
+                     log_N = +0.6339  (se 0.1744, t +3.6)
+
+3) Threshold block (hk_k8): compare predictors
+  gamma50 ~ (V0)^(-0.145)   R2=0.665
+  gamma50 ~ (V0/sigma_th)^(-0.156)   R2=0.891
+  gamma50 ~ (sigma_th - V0)^(+0.195)   R2=0.765
+
+4H) block H: gamma50 relative to normal/random placement at the same target V0
+   homophily=           0.5  V0=0.0103  gamma50=0.155  ratio=0.975  op_assort=0.15  skew=-0.05
+   homophily=           0.5  V0=0.0232  gamma50=0.133  ratio=0.912  op_assort=0.15  skew=-0.05
+   homophily=           0.5  V0=0.0411  gamma50=0.107  ratio=0.866  op_assort=0.15  skew=-0.06
+   homophily=           0.8  V0=0.0103  gamma50=0.135  ratio=0.851  op_assort=0.39  skew=-0.05
+   homophily=           0.8  V0=0.0232  gamma50=0.116  ratio=0.800  op_assort=0.39  skew=-0.05
+   homophily=           0.8  V0=0.0411  gamma50=0.096  ratio=0.780  op_assort=0.39  skew=-0.06
+   homophily=           1.0  V0=0.0103  gamma50=0.126  ratio=0.792  op_assort=0.60  skew=-0.05
+   homophily=           1.0  V0=0.0232  gamma50=0.104  ratio=0.712  op_assort=0.60  skew=-0.05
+   homophily=           1.0  V0=0.0411  gamma50=0.083  ratio=0.674  op_assort=0.60  skew=-0.06
+
+5) Empirical inputs (their own opinions): gamma50 and the prediction from V0 + network
+        bluesky_bb: V0=0.0290  gamma50=0.531 [0.525, 0.536]  predicted=0.538  op_assort=0.11  mean=0.28  skew=1.48
+             covid: V0=0.0225  gamma50=0.119 [0.113, 0.120]  predicted=0.203  op_assort=0.33  mean=0.51  skew=-0.13
+       reddit2015R: V0=0.0064  gamma50=0.585 [0.582, 0.589]  predicted=0.200  op_assort=-0.02  mean=0.49  skew=-0.20
+        reddit2016: V0=0.0100  gamma50=0.519 [0.515, 0.524]  predicted=0.266  op_assort=-0.05  mean=0.50  skew=-0.00
