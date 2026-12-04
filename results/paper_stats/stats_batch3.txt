@@ -1,0 +1,5 @@
+Rewiring ablation, final G/L (on vs off): n = 20 vs 20; mean 78.7281 vs 58.2111; difference 20.5170 (95% CI 3.2271 to 37.8070); Welch t = 2.403, df = 37.7, two-sided p = 0.0213; Hedges g = 0.74
+Rewiring ablation, final local variance (on vs off): n = 20 vs 20; mean 0.0029 vs 0.0043; difference -0.0013 (95% CI -0.0022 to -0.0004); Welch t = -3.023, df = 29.1, two-sided p = 0.0052; Hedges g = -0.94
+Rewiring ablation: first-fission time identical seed by seed: True
+Rewiring ablation: edge count on 3978.6, off 2605.7, reduction 34.5%
+Asymmetric signals: Spearman rho(p_A, t0) over all runs = 0.619, p = 9.51e-10, n = 80

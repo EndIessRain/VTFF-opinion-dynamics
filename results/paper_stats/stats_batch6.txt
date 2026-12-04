@@ -1,0 +1,50 @@
+Panel: 840 community-months; months 2014-01 to 2017-03 (39 months); communities per month 17-26 (median 21)
+  community size: median 78, IQR 41-154, range 10-540
+  tracks (clusters): 739; observed in one month 696, in two or more 43, longest 16 months
+  edge removal rate: mean 0.582, s.d. 0.128; splits 94 of 840
+  community opinion variance (quantile scale): median 0.0604, range 0.0001-0.1801
+
+edge_dissolution: beta 0.0383 (95% CI 0.0244 to 0.0522), p 8.94e-08, n 840, clusters 739; fit 0.496 -> 0.532; BIC -1338.3 -> -1394.4; reproduces repository: True
+interaction_decay: beta -0.0694 (95% CI -0.1023 to -0.0365), p 4.00e-05, n 840, clusters 739; fit 0.280 -> 0.300; BIC 470.9 -> 454.3; reproduces repository: True
+cross_frac_change: beta 0.0113 (95% CI 0.0011 to 0.0215), p 3.04e-02, n 840, clusters 739; fit 0.419 -> 0.428; BIC -2130.2 -> -2137.1; reproduces repository: True
+split: beta -0.0392 (95% CI -0.3394 to 0.2610), p 7.98e-01, n 840, clusters 739; fit nan -> nan; BIC 819.2 -> 825.9; reproduces repository: True
+  edge removal: odds-free scale; one s.d. of variance = 3.8 percentage points
+
+CV edge_dissolution (R2): controls only 0.185 (folds -0.10, 0.62, -0.45, 0.37, 0.49); with variance 0.268 (folds 0.10, 0.58, -0.30, 0.42, 0.54); improved in 4 of 5
+CV split (AUC): controls only 0.653 (folds 0.56, 0.67, 0.78, 0.63, 0.62); with variance 0.644 (folds 0.54, 0.68, 0.76, 0.62, 0.62); improved in 1 of 5
+
+Permutation tests: observed 0.0383; circular shift p = 0.0 (1000 draws); within-month shuffle p = 0.0 (1000 draws)
+  circular: no stored draws in permutation_draws.npz
+  shuffle: 1000 stored draws; |coef| 99th percentile 0.0123, max 0.0154
+
+Robustness branches (coefficient of standardized variance, p):
+  Opinion window 2 months (n 840): edge_dissolution +0.0295 (p 2.6e-05); interaction_decay -0.0594 (p 0.0006); cross_frac_change +0.0087 (p 0.059); split -0.1362 (p 0.34)
+  Opinion window 6 months (n 840): edge_dissolution +0.0372 (p 1.2e-08); interaction_decay -0.0740 (p 1.1e-05); cross_frac_change +0.0118 (p 0.011); split +0.1020 (p 0.55)
+  Communities of 20 or more (n 750): edge_dissolution +0.0253 (p 0.00022); interaction_decay -0.0645 (p 0.00085); cross_frac_change +0.0108 (p 0.029); split -0.4682 (p 0.03)
+  Two-month periods (n 392): cross_frac_change +0.0054 (p 0.59); edge_dissolution +0.0208 (p 0.0099); interaction_decay -0.0154 (p 0.56); split +0.3880 (p 0.24)
+  Three-month periods (n 253): cross_frac_change +0.0009 (p 0.94); edge_dissolution +0.0168 (p 0.15); interaction_decay -0.0181 (p 0.68); split -0.1864 (p 0.78)
+  Louvain communities (n 862): cross_frac_change +0.0087 (p 0.056); edge_dissolution +0.0248 (p 9.2e-06); interaction_decay -0.0682 (p 1.4e-05); split +0.1659 (p 0.4)
+
+Network-level series: 40 months; differenced series of 39 values
+  edge_dissolution_rate: Granger variance -> outcome F 0.001, p 0.97 (lag 1); outcome -> variance F 0.392, p 0.54; largest |cross-correlation| at lag 3 (-0.29)
+  cross_comm_frac: Granger variance -> outcome F 0.439, p 0.51 (lag 1); outcome -> variance F 0.380, p 0.54; largest |cross-correlation| at lag 6 (0.45)
+
+Nonlinear edge_dissolution: AIC linear -1616.9, spline -1657.2, threshold -1658.8; BIC -1394.4, -1420.5, -1431.6; breakpoint 0.0377 (95% CI 0.0256-0.0425); bootstrap sup-F p 0.0
+Nonlinear split: AIC linear 459.5, spline 451.5, threshold 449.2; BIC 682.0, 688.2, 676.4; breakpoint 0.0309 (95% CI 0.0265-0.0684); bootstrap sup-F p 0.0
+Deciles of community variance: edge removal rate and split rate
+  0.0001-0.0286: n 84; removal 0.413 (0.373-0.452); split 0.119 (0.066-0.205), 10 of 84
+  0.0286-0.0399: n 84; removal 0.546 (0.516-0.575); split 0.238 (0.160-0.339), 20 of 84
+  0.0399-0.0476: n 84; removal 0.574 (0.554-0.594); split 0.167 (0.102-0.261), 14 of 84
+  0.0476-0.0537: n 84; removal 0.604 (0.584-0.623); split 0.071 (0.033-0.147), 6 of 84
+  0.0537-0.0604: n 84; removal 0.598 (0.573-0.623); split 0.119 (0.066-0.205), 10 of 84
+  0.0604-0.0670: n 84; removal 0.628 (0.609-0.647); split 0.048 (0.019-0.116), 4 of 84
+  0.0670-0.0726: n 84; removal 0.634 (0.615-0.652); split 0.060 (0.026-0.132), 5 of 84
+  0.0726-0.0804: n 84; removal 0.602 (0.580-0.624); split 0.107 (0.057-0.191), 9 of 84
+  0.0804-0.0947: n 84; removal 0.630 (0.608-0.652); split 0.083 (0.041-0.162), 7 of 84
+  0.0947-0.1801: n 84; removal 0.595 (0.580-0.610); split 0.107 (0.057-0.191), 9 of 84
+
+Edge panel: 303404 edge-months; distinct edges 112407; removal rate 0.682; months 39
+  controls_plus_dq: coef 0.0979 (odds ratio 1.103), p clustered by edge 2.27e-64, by month 1.97e-59
+  controls_dq_samecomm: coef 0.0846 (odds ratio 1.088), p clustered by edge 2.05e-50, by month 1.35e-46; same community -0.669 (p 0)
+  edge permutation: observed 0.0979, p 0.0 (200 draws)
+  removal rate by decile of |q_i - q_j|: 0.573, 0.633, 0.671, 0.700, 0.729, 0.751, 0.752, 0.731, 0.690, 0.590

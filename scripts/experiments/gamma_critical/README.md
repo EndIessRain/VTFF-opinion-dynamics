@@ -1,61 +1,56 @@
-# 临界外场强度 γ_c 扫描
+# Critical field strength scan
 
-## 这个实验回答什么问题
+## Question
 
-面对不同程度的观点冲突，外部信号至少要多强（γ_c），网络才会裂变、形成回音壁？
-这个临界值受哪些因素影响：初始观点方差 V0、网络结构、观点分布形状、同质性、阈值、规模？
+How strong must the external signal be (the critical field strength) for a network to undergo fission within 500 steps, and how does this value depend on the initial opinion variance V0, network structure, the shape of the opinion distribution, homophily, the variance threshold and system size?
 
-所有模拟直接调用仓库里的 VTFF 模型 `src/vtff/model_v3_realdata.py`，参数和主矩阵相同（p_media = 0.4，λ = 5，σ²_th = 0.07，ε = 0.5，μ = 0.3，τ = 10，500 步）。
-一次实验只要在 500 步内发生第一次裂变，就记为"裂变"。
+All simulations call the VTFF model in `src/vtff/model_v3_realdata.py` with the parameters of the main simulation matrix (p_media = 0.4, λ = 5, σ²_th = 0.07, ε = 0.5, μ = 0.3, check interval 10, 500 steps). A run counts as "fission" if its first fission occurs within 500 steps.
 
-## 实验分组（--blocks）
+## Condition blocks (`--blocks`)
 
-| 组 | 改变的量 | 条件数 |
+| Block | What varies | Conditions |
 |---|---|---|
-| E | 真实输入原样使用：reddit2015R（统一映射后）、reddit2016、reddit2015_orig（旧映射，作对照）、COVID、Bluesky backbone | 5 |
-| T | 网络结构 × V0。观点取正态分布、随机放置。网络：HK（平均度 4、8、16、32）、ER、WS，以及 6 个真实网络 | 72 |
-| D | V0 相同时的分布形状：两阵营 50/50、两阵营 80/20、均值偏到 0.35 | 12 |
-| H | 同质性：让观点相近的人在网络上相邻（按 Fiedler 向量排序），程度 0.5 / 0.8 / 1.0 | 9 |
-| S | 裂变阈值 σ²_th = 0.05 / 0.09 / 0.11，用来检验 γ_c 取决于 V0 本身，还是取决于 V0/σ²_th | 12 |
-| N | 系统规模 N = 500 / 2000 | 6 |
+| E | Empirical inputs as they are: Reddit 2015 (common mapping), Reddit 2016, Reddit 2015 with the original mapping (control), COVID-19, Bluesky backbone | 5 |
+| T | Network structure × V0. Normal opinions placed at random. Networks: Holme-Kim (mean degree 4, 8, 16, 32), ER, WS and six empirical networks | 72 |
+| D | Distribution shape at equal V0: two groups 50/50, two groups 80/20, mean shifted to 0.35 | 12 |
+| H | Homophily: similar opinions placed on neighbouring nodes (ordering by the Fiedler vector), strength 0.5 / 0.8 / 1.0 | 9 |
+| S | Variance threshold σ²_th = 0.05 / 0.09 / 0.11, to test whether the critical value depends on V0 or on V0/σ²_th | 12 |
+| N | System size N = 500 / 2000 | 6 |
 
-## 两阶段扫描
+## Two-stage scan
 
-1. **第一阶段**：每个条件用粗网格，γ 从 0.05 到 1.20，步长 0.05，每个 γ 跑 4 个种子。
-2. **第二阶段**：程序根据第一阶段的结果，自动在每个条件的转折区间内加密，步长 0.01，每个 γ 跑 12 个种子。
+1. **Stage 1**: a coarse grid for every condition, γ from 0.05 to 1.20 in steps of 0.05, 4 seeds per γ.
+2. **Stage 2**: the script refines each condition around its transition, in steps of 0.01, 12 seeds per γ.
 
-一次实验一旦发生裂变就立即停止，所以 γ 高于临界值的实验耗时很短。
+A run stops at its first fission, so runs above the critical value are short.
 
-## 运行
+## Running
 
-在仓库根目录执行：
+From the repository root:
 
 ```bash
-pip install tqdm              # 进度条；没有 tqdm 时会改为每 50 次打印一行进度
-# 1) 先看任务量
+# 1) workload only
 python scripts/experiments/gamma_critical/run_gamma_critical.py --workers 20 --dry-run
-# 2) 正式运行（两个阶段自动接续；进度条显示已完成数、速度、剩余时间、裂变次数）
+# 2) full run (stage 2 follows stage 1 automatically)
 python scripts/experiments/gamma_critical/run_gamma_critical.py --workers 20
-# 3) 分析与作图
+# 3) analysis
 python scripts/experiments/gamma_critical/analyze_gamma_critical.py
+python scripts/experiments/gamma_critical/fit_relations.py
 ```
 
-- **中断后续跑**：再执行一次同样的命令即可。已完成的实验保存在 `outputs/gamma_critical/runs.csv`，程序会自动跳过。
-- **先快速看趋势**：执行 `--blocks E,T --quick`（种子更少，第二阶段步长 0.02）。之后去掉 `--quick` 再运行一次，程序只会补跑缺少的种子。
-- **只跑部分网络**：例如 `--networks hk_k4,hk_k8,hk_k16,hk_k32`。
-- **耗时参考**：云端单核跑一次 N = 1000、500 步大约需要 15 秒。全部分组的第一阶段在 20 核上最多约 4.7 小时，裂变后提前停止通常能省下一半左右。第二阶段的耗时和第一阶段相近。建议放在夜里跑，或者先跑 `--blocks E,T`。
+- **Resuming**: run the same command again; finished runs in `outputs/gamma_critical/runs.csv` are skipped.
+- **Quick look**: `--blocks E,T --quick` (fewer seeds, stage-2 step 0.02); a later run without `--quick` adds only the missing seeds.
+- **Subset of networks**: e.g. `--networks hk_k4,hk_k8,hk_k16,hk_k32`.
+- **Run time**: one run with N = 1000 and 500 steps takes about 15 s on one core. Stage 1 of all blocks takes at most about 4.7 h on 20 cores (early stopping after fission usually halves this); stage 2 takes about as long.
 
-## 输出（outputs/gamma_critical/）
+## Output
 
-- `runs.csv`：每次实验一行，包含 γ、种子、V0、是否裂变、t0，以及裂变前方差的最大值和平台值。
-- `condition_features.csv`：每个条件的网络与观点特征，包括 V0、平均度、聚类系数、度的变异系数、观点同配性、偏度、中间区间占比、S 和 Ω 的均值等。
-- `analysis/gamma_c_table.csv`：每个条件的 γ50（裂变概率为 50% 时的 γ，含 95% bootstrap 区间）和转折宽度。
-- `analysis/fits.txt`：所有拟合结果，包括：
-  1. 每个网络内的 γ50 与 V0 的幂律拟合，γ50 = A·V0^(-α)，α = 1 表示严格反比；
-  2. 在 V0 相同的情况下，网络特征如何移动 γ50（多元回归）；
-  3. 阈值组中三种解释的比较：V0、V0/σ²_th、σ²_th − V0；
-  4. 分布形状和同质性相对于"正态、随机放置"的变化；
-  5. 真实数据的 γ50，以及只用 V0 和网络特征得到的预测值。
-- `analysis/fig1…fig6*.png`：对应的图。
+Runs write to `outputs/gamma_critical/` (not tracked). The archived results used in the paper are in `results/validation/gamma_critical/`:
 
-`--horizon 300` 可以把观察期缩短到 300 步重新统计，用来检查结论是否依赖 500 步这个观察窗口，不需要重新跑模拟。
+- `runs.csv`: one row per run (γ, seed, V0, fission or not, t0, maximum and plateau of the pre-fission variance)
+- `condition_features.csv`: network and opinion features of each condition (V0, mean degree, clustering, coefficient of variation of degree, opinion assortativity, skewness, share of intermediate opinions, means of S and Ω)
+- `analysis/gamma_c_table.csv`: γ50 of each condition (γ at which the probability of fission is 0.5, with 95% bootstrap interval) and transition width
+- `analysis/fits.txt`, `analysis/per_network_V0_fits.csv`, `analysis/relation_fits.csv`: the fits, including Relations A and B of the paper
+- `run_config.json`: settings of the scan
+
+`--horizon 300` recomputes the outcomes with a 300-step observation period from the stored runs, without new simulations.

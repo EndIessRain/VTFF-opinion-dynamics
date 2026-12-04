@@ -1,0 +1,21 @@
+# Second reference environment: Python 3.11.9 (Windows 10/11, x86-64), plain venv/pip.
+#   python -m venv .venv-py311 && .venv-py311\Scripts\activate && pip install -r requirements-py311.txt
+#
+# Used for (see README, "Two Python environments"):
+#   - the nine-model runs with the common Reddit opinion mapping (scripts/experiments/reddit_remap/)
+#     and their HN top-up (scripts/experiments/hn_topup/, part "reddit")
+#   - the statistics of the Supplementary Information (scripts/paper_stats/)
+#   - the figures marked "py311" in figures/paper/make_all.py
+# diptest is NOT installed here: the dip column of the Reddit-remap results is NaN.
+# python-louvain IS installed here (it was present when the Reddit-remap results were produced).
+numpy==1.26.4
+scipy==1.15.2
+pandas==2.2.2
+networkx==3.4.2
+matplotlib==3.10.7
+scikit-learn==1.6.1
+igraph==1.0.0
+python-louvain==0.16
+pyarrow==21.0.0
+psutil==5.9.8
+tqdm==4.67.1

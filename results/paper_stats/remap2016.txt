@@ -1,0 +1,11 @@
+VTFF t0: original 165.00 +/- 51.55, transferred 139.50 +/- 39.53; difference 25.50 = 1.76 s.e.; Welch t 1.76, p 0.088
+VTFF G/L components: original 9.59 +/- 3.71, transferred 7.66 +/- 3.14; difference 1.94 = 1.78 s.e.; Welch t 1.78, p 0.083
+transferred input, Baumann: -
+transferred input, DW: -
+transferred input, FJ: -
+transferred input, HK: -
+transferred input, HN: -
+transferred input, KB: -
+transferred input, Sasahara: -
+transferred input, Sasahara+field: C
+transferred input, VTFF: BCVD

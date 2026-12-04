@@ -2,11 +2,10 @@
 """
 Section 3.6 reruns on Holme-Kim networks with the main-experiment model
 ======================================================================
-The bifurcation (Fig. 5) and no-fission control (Fig. 6) of Section 3.6 were
-run with the earlier model (src/vtff_legacy/model_refactored.py), whose default
-network is Barabasi-Albert and whose minimum community size is 10. The text says
-Holme-Kim. This script reruns them with the current model
-(src/vtff/model_v3_realdata.py) and the main-experiment settings:
+Runs the bifurcation, pressure-valve and phase-diagram experiments on Holme-Kim
+networks with the current model (src/vtff/model_v3_realdata.py) and the
+main-experiment settings (the earlier implementation in src/vtff_legacy/ uses
+Barabasi-Albert networks and a minimum community size of 10):
 
   Holme-Kim, N = 1000, m = 4 (mean degree 8), p_triad = 0.3
   epsilon = 0.5, mu = 0.3, N_min = 15, check every 10 steps, refractory 0,
@@ -34,7 +33,7 @@ when the same command is run again.
 
 Usage (repository root):
   python scripts/experiments/hk_rerun_3_6/run_hk_rerun.py gamma50 --seeds 40
-  python scripts/experiments/hk_rerun_3_6/run_hk_rerun.py bifurcation --gamma 0.19 --n-runs 1000
+  python scripts/experiments/hk_rerun_3_6/run_hk_rerun.py bifurcation --gamma 0.185 --n-runs 1000
   python scripts/experiments/hk_rerun_3_6/run_hk_rerun.py valve
   python scripts/experiments/hk_rerun_3_6/run_hk_rerun.py phase --repeats 20
 """

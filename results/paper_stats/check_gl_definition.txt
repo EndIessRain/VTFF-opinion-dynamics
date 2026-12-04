@@ -1,0 +1,66 @@
+bluesky2024_backbone   Baumann         valid=True  G/L_comp=       1.000 G/L_louvain=       1.003 C_comp=False C_louvain=False
+bluesky2024_backbone   DW              valid=False G/L_comp=       1.000 G/L_louvain=       1.163 C_comp=False C_louvain=False
+bluesky2024_backbone   FJ              valid=False G/L_comp=       1.000 G/L_louvain=       1.337 C_comp=False C_louvain=False
+bluesky2024_backbone   HK              valid=False G/L_comp=       1.000 G/L_louvain=       1.228 C_comp=False C_louvain=False
+bluesky2024_backbone   HN              valid=False G/L_comp=       1.000 G/L_louvain=       3.847 C_comp=False C_louvain=False
+bluesky2024_backbone   KB              valid=False G/L_comp=   11354.473 G/L_louvain=   11354.473 C_comp=False C_louvain=False
+bluesky2024_backbone   Sasahara        valid=False G/L_comp=   13656.684 G/L_louvain=   16075.969 C_comp=False C_louvain=False
+bluesky2024_backbone   Sasahara+field  valid=True  G/L_comp=     128.001 G/L_louvain=     214.236 C_comp=True  C_louvain=True
+bluesky2024_backbone   VTFF            valid=True  G/L_comp=       6.377 G/L_louvain=       6.385 C_comp=True  C_louvain=True
+bluesky2024_dense      Baumann         valid=True  G/L_comp=       1.000 G/L_louvain=       1.064 C_comp=False C_louvain=False
+bluesky2024_dense      DW              valid=False G/L_comp=       1.000 G/L_louvain=       1.155 C_comp=False C_louvain=False
+bluesky2024_dense      FJ              valid=False G/L_comp=       1.000 G/L_louvain=       1.293 C_comp=False C_louvain=False
+bluesky2024_dense      HK              valid=False G/L_comp=       1.000 G/L_louvain=       1.305 C_comp=False C_louvain=False
+bluesky2024_dense      HN              valid=False G/L_comp=         nan G/L_louvain=         nan C_comp=False C_louvain=None
+bluesky2024_dense      KB              valid=False G/L_comp=    9403.310 G/L_louvain=   10070.512 C_comp=False C_louvain=False
+bluesky2024_dense      Sasahara        valid=False G/L_comp=       1.001 G/L_louvain=       6.804 C_comp=False C_louvain=False
+bluesky2024_dense      Sasahara+field  valid=True  G/L_comp=       1.000 G/L_louvain=       1.320 C_comp=False C_louvain=False
+bluesky2024_dense      VTFF            valid=True  G/L_comp=       2.508 G/L_louvain=       2.508 C_comp=False C_louvain=False
+covid                  Baumann         valid=False G/L_comp=       0.000 G/L_louvain=       0.000 C_comp=False C_louvain=False
+covid                  DW              valid=False G/L_comp=       1.000 G/L_louvain=         nan C_comp=False C_louvain=None
+covid                  FJ              valid=False G/L_comp=       1.000 G/L_louvain=       1.050 C_comp=False C_louvain=False
+covid                  HK              valid=False G/L_comp=       1.000 G/L_louvain=         nan C_comp=False C_louvain=None
+covid                  HN              valid=False G/L_comp=       8.534 G/L_louvain=         nan C_comp=False C_louvain=None
+covid                  KB              valid=False G/L_comp=         nan G/L_louvain=         nan C_comp=False C_louvain=None
+covid                  Sasahara        valid=False G/L_comp=      59.570 G/L_louvain=      59.570 C_comp=False C_louvain=False
+covid                  Sasahara+field  valid=True  G/L_comp=    1886.362 G/L_louvain=    2306.070 C_comp=True  C_louvain=True
+covid                  VTFF            valid=True  G/L_comp=      78.887 G/L_louvain=         nan C_comp=True  C_louvain=None
+reddit2015             Baumann         valid=True  G/L_comp=       1.000 G/L_louvain=       1.019 C_comp=False C_louvain=False
+reddit2015             DW              valid=False G/L_comp=       1.000 G/L_louvain=         nan C_comp=False C_louvain=None
+reddit2015             FJ              valid=False G/L_comp=       1.000 G/L_louvain=       1.094 C_comp=False C_louvain=False
+reddit2015             HK              valid=False G/L_comp=       1.000 G/L_louvain=         nan C_comp=False C_louvain=None
+reddit2015             HN              valid=False G/L_comp=       1.017 G/L_louvain=         nan C_comp=False C_louvain=None
+reddit2015             KB              valid=False G/L_comp=       0.992 G/L_louvain=         nan C_comp=False C_louvain=None
+reddit2015             Sasahara        valid=False G/L_comp=   10230.557 G/L_louvain=   10230.557 C_comp=False C_louvain=False
+reddit2015             Sasahara+field  valid=True  G/L_comp=       2.259 G/L_louvain=      13.699 C_comp=False C_louvain=True  <-- outcome differs
+reddit2015             VTFF            valid=True  G/L_comp=       1.116 G/L_louvain=         nan C_comp=False C_louvain=None
+reddit2016             Baumann         valid=True  G/L_comp=       1.000 G/L_louvain=       1.023 C_comp=False C_louvain=False
+reddit2016             DW              valid=False G/L_comp=       1.000 G/L_louvain=         nan C_comp=False C_louvain=None
+reddit2016             FJ              valid=False G/L_comp=       1.000 G/L_louvain=       1.021 C_comp=False C_louvain=False
+reddit2016             HK              valid=False G/L_comp=       1.000 G/L_louvain=         nan C_comp=False C_louvain=None
+reddit2016             HN              valid=False G/L_comp=       1.015 G/L_louvain=         nan C_comp=False C_louvain=None
+reddit2016             KB              valid=False G/L_comp=         nan G/L_louvain=         nan C_comp=False C_louvain=None
+reddit2016             Sasahara        valid=False G/L_comp=     892.535 G/L_louvain=     892.535 C_comp=False C_louvain=False
+reddit2016             Sasahara+field  valid=True  G/L_comp=       1.115 G/L_louvain=      38.268 C_comp=False C_louvain=True  <-- outcome differs
+reddit2016             VTFF            valid=True  G/L_comp=       8.987 G/L_louvain=         nan C_comp=True  C_louvain=None
+synthetic_hk           Baumann         valid=False G/L_comp=       0.000 G/L_louvain=       0.000 C_comp=False C_louvain=False
+synthetic_hk           DW              valid=False G/L_comp=       1.000 G/L_louvain=         nan C_comp=False C_louvain=None
+synthetic_hk           FJ              valid=False G/L_comp=       1.000 G/L_louvain=       1.025 C_comp=False C_louvain=False
+synthetic_hk           HK              valid=False G/L_comp=       1.000 G/L_louvain=         nan C_comp=False C_louvain=None
+synthetic_hk           HN              valid=False G/L_comp=       1.250 G/L_louvain=         nan C_comp=False C_louvain=None
+synthetic_hk           KB              valid=False G/L_comp=  152305.392 G/L_louvain=         nan C_comp=False C_louvain=None
+synthetic_hk           Sasahara        valid=False G/L_comp=    5684.260 G/L_louvain=    5684.260 C_comp=False C_louvain=False
+synthetic_hk           Sasahara+field  valid=True  G/L_comp=     601.845 G/L_louvain=     613.107 C_comp=True  C_louvain=True
+synthetic_hk           VTFF            valid=True  G/L_comp=      60.860 G/L_louvain=         nan C_comp=True  C_louvain=None
+reddit2015_remap       Baumann         valid=True  G/L_comp=       1.000 G/L_louvain=       1.018 C_comp=False C_louvain=False
+reddit2015_remap       DW              valid=False G/L_comp=       1.000 G/L_louvain=       1.007 C_comp=False C_louvain=False
+reddit2015_remap       FJ              valid=False G/L_comp=       1.000 G/L_louvain=       1.093 C_comp=False C_louvain=False
+reddit2015_remap       HK              valid=False G/L_comp=       1.000 G/L_louvain=       1.001 C_comp=False C_louvain=False
+reddit2015_remap       HN              valid=False G/L_comp=       1.025 G/L_louvain=       9.611 C_comp=False C_louvain=False
+reddit2015_remap       KB              valid=False G/L_comp=      22.948 G/L_louvain=      22.948 C_comp=False C_louvain=False
+reddit2015_remap       Sasahara        valid=False G/L_comp=     526.318 G/L_louvain=     526.318 C_comp=False C_louvain=False
+reddit2015_remap       Sasahara+field  valid=True  G/L_comp=       1.135 G/L_louvain=      42.310 C_comp=False C_louvain=True  <-- outcome differs
+reddit2015_remap       VTFF            valid=True  G/L_comp=       1.000 G/L_louvain=       1.051 C_comp=False C_louvain=False
+
+Pairs whose C outcome differs between definitions: [('reddit2015', 'Sasahara+field'), ('reddit2016', 'Sasahara+field'), ('reddit2015_remap', 'Sasahara+field')]
+Largest Baumann G/L (components, Louvain): 1.000, 1.064

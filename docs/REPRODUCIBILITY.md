@@ -2,6 +2,8 @@
 
 This document maps the manuscript's added validation claims to the smallest public set of scripts and numerical source data needed to inspect or reproduce them.
 
+Figures, tables and the statistics of the Supplementary Information are mapped to their scripts and source data in the README ("Figures and tables of the paper", "Statistics and tables of the Supplementary Information").
+
 | Evidence block | Primary scripts | Public source data |
 |---|---|---|
 | Reddit community variance predicts next-month dissolution and interaction decay | `scripts/experiments/temporal_validation/run_temporal_validation.py`, `quantile_panel_analysis.py` | `results/validation/temporal/panel_quantile.csv`, `main_quantile_regressions.csv`, `cv_quantile.csv` |

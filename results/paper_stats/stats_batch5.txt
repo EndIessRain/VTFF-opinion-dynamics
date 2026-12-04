@@ -1,0 +1,185 @@
+Human: 55 responses; excluded fast 3, attention 2, item 21 0; retained 50
+  completion time of retained: median 357 s, range 195-789 s
+AI new batch: model deepseek-chat, temperature 1.3, generated 2026-10-25; 200 questionnaires (variant [0]), excluded attention 0, item 21 1, incomplete 1; valid 198; personas of valid {'agreeable': 40, 'neurotic': 40, 'conformist': 40, 'assertive': 39, 'curious': 39}
+  drawn 100; personas {'curious': 22, 'agreeable': 22, 'neurotic': 21, 'assertive': 19, 'conformist': 16}
+AI original batch (extreme level): 165 questionnaires, valid 163; drawn 100; versions in sample {0: 23, 1: 22, 2: 16, 3: 18, 4: 21}
+
+## human
+  sample: human
+  n: 50
+  muted_and_blocked: 14
+  muted_first: 13
+  ever_block_or_leave: 17
+  ever_mute: 40
+  block_yes_Q25: 9
+  block_n: 7
+  block_pooled_selected: 0.560
+  block_pooled_unselected: 0.430
+  block_mean_diff: 0.170
+  block_ci: (-0.123, 0.463)
+  block_n_positive: 5
+  block_wilcoxon_p: 0.219
+  follow_n: 10
+  follow_pooled_selected: 0.260
+  follow_pooled_unselected: 0.480
+  follow_mean_diff: -0.177
+  follow_ci: (-0.394, 0.041)
+  follow_n_positive: 2
+  follow_wilcoxon_p: 0.131
+  follow_any: 10
+  follow_and_block_overlap: 0
+  Q19_mean: 2.880
+  Q32_mean: 4.560
+  comfort_diff: 1.680
+  comfort_ci: (1.28, 2.08)
+  comfort_t: 8.448
+  comfort_df: 49
+  comfort_p: 3.97e-11
+  comfort_dz: 1.195
+  more_comfortable: 38
+  less_comfortable: 4
+  rho_distance_comfortgain: (0.05, 0.722)
+  rho_distance_speakmore: (0.08, 0.558)
+  Q7_mean_sd_median: (75.5, 17.1, 80.0)
+  mean_distance_to_members: 0.455
+ week  discomfort_mean  discomfort_sd  ci_lo  ci_hi  action_1  action_2  action_3  action_4  action_5
+    1             2.34           2.18   1.72   2.96        23        16        11         0         0
+    2             3.96           2.36   3.29   4.63        10        16        21         3         0
+    3             4.46           2.83   3.66   5.26        12         9        25         3         1
+    4             5.86           2.87   5.04   6.68         7         5        25         4         9
+    5             5.56           2.91   4.73   6.39         8         5        23         3        11
+
+## ai_new
+  sample: ai_new
+  n: 100
+  muted_and_blocked: 66
+  muted_first: 65
+  ever_block_or_leave: 67
+  ever_mute: 99
+  block_yes_Q25: 98
+  block_n: 98
+  block_pooled_selected: 0.630
+  block_pooled_unselected: 0.400
+  block_mean_diff: 0.229
+  block_ci: (0.183, 0.275)
+  block_n_positive: 86
+  block_wilcoxon_p: 8.34e-14
+  follow_n: 99
+  follow_pooled_selected: 0.220
+  follow_pooled_unselected: 0.490
+  follow_mean_diff: -0.269
+  follow_ci: (-0.292, -0.247)
+  follow_n_positive: 2
+  follow_wilcoxon_p: 9.66e-18
+  follow_any: 99
+  follow_and_block_overlap: 0
+  Q19_mean: 1.870
+  Q32_mean: 5.440
+  comfort_diff: 3.570
+  comfort_ci: (3.34, 3.8)
+  comfort_t: 30.858
+  comfort_df: 99
+  comfort_p: 1.36e-52
+  comfort_dz: 3.086
+  more_comfortable: 100
+  less_comfortable: 0
+  rho_distance_comfortgain: (0.07, 0.481)
+  rho_distance_speakmore: (0.17, 0.089)
+  Q7_mean_sd_median: (52.8, 24.6, 55.0)
+  mean_distance_to_members: 0.451
+ week  discomfort_mean  discomfort_sd  ci_lo  ci_hi  action_1  action_2  action_3  action_4  action_5
+    1             4.58           1.07   4.37   4.79        32        61         7         0         0
+    2             6.23           1.11   6.01   6.45         4        41        52         2         1
+    3             7.47           1.01   7.27   7.67         0         7        66        26         1
+    4             8.09           0.92   7.91   8.27         0         2        41        50         7
+    5             8.43           0.91   8.25   8.61         0         6        42        33        19
+
+## ai_old
+  sample: ai_old
+  n: 100
+  muted_and_blocked: 56
+  muted_first: 55
+  ever_block_or_leave: 60
+  ever_mute: 95
+  block_yes_Q25: 80
+  block_n: 80
+  block_pooled_selected: 0.640
+  block_pooled_unselected: 0.400
+  block_mean_diff: 0.236
+  block_ci: (0.186, 0.287)
+  block_n_positive: 72
+  block_wilcoxon_p: 5.3e-12
+  follow_n: 82
+  follow_pooled_selected: 0.220
+  follow_pooled_unselected: 0.490
+  follow_mean_diff: -0.271
+  follow_ci: (-0.306, -0.237)
+  follow_n_positive: 4
+  follow_wilcoxon_p: 4.84e-13
+  follow_any: 82
+  follow_and_block_overlap: 6
+  Q19_mean: 1.980
+  Q32_mean: 5.350
+  comfort_diff: 3.370
+  comfort_ci: (3.136, 3.604)
+  comfort_t: 28.615
+  comfort_df: 99
+  comfort_p: 1.13e-49
+  comfort_dz: 2.862
+  more_comfortable: 99
+  less_comfortable: 1
+  rho_distance_comfortgain: (0.13, 0.203)
+  rho_distance_speakmore: (0.3, 0.003)
+  Q7_mean_sd_median: (53.8, 23.7, 55.0)
+  mean_distance_to_members: 0.450
+ week  discomfort_mean  discomfort_sd  ci_lo  ci_hi  action_1  action_2  action_3  action_4  action_5
+    1             4.93           1.23   4.69   5.17        26        65         9         0         0
+    2             6.60           1.18   6.37   6.83         3        40        53         4         0
+    3             7.69           1.13   7.46   7.92         0         8        71        20         1
+    4             7.94           1.11   7.72   8.16         0        11        43        42         4
+    5             8.35           1.11   8.13   8.57         0         8        49        33        10
+
+## human, 300 s threshold (excluded fast 19, attention 2, item 21 0)
+  sample: human_300s
+  n: 35
+  muted_and_blocked: 10
+  muted_first: 10
+  ever_block_or_leave: 13
+  ever_mute: 28
+  block_yes_Q25: 7
+  block_n: 6
+  block_pooled_selected: 0.540
+  block_pooled_unselected: 0.430
+  block_mean_diff: 0.123
+  block_ci: (-0.212, 0.458)
+  block_n_positive: 4
+  block_wilcoxon_p: 0.438
+  follow_n: 8
+  follow_pooled_selected: 0.240
+  follow_pooled_unselected: 0.470
+  follow_mean_diff: -0.233
+  follow_ci: (-0.39, -0.076)
+  follow_n_positive: 1
+  follow_wilcoxon_p: 0.023
+  follow_any: 8
+  follow_and_block_overlap: 0
+  Q19_mean: 2.657
+  Q32_mean: 4.571
+  comfort_diff: 1.914
+  comfort_ci: (1.463, 2.366)
+  comfort_t: 8.616
+  comfort_df: 34
+  comfort_p: 4.58e-10
+  comfort_dz: 1.456
+  more_comfortable: 29
+  less_comfortable: 2
+  rho_distance_comfortgain: (0.35, 0.042)
+  rho_distance_speakmore: (0.22, 0.211)
+  Q7_mean_sd_median: (69.7, 16.0, 75.0)
+  mean_distance_to_members: 0.447
+ week  discomfort_mean  discomfort_sd  ci_lo  ci_hi  action_1  action_2  action_3  action_4  action_5
+    1             2.43           2.05   1.73   3.13        17        10         8         0         0
+    2             4.11           2.17   3.37   4.86         7        10        16         2         0
+    3             5.03           2.68   4.11   5.95         6         6        19         3         1
+    4             6.11           2.70   5.19   7.04         3         3        18         3         8
+    5             6.09           2.91   5.08   7.09         4         3        17         1        10

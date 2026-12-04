@@ -1,0 +1,3 @@
+observed coefficient 0.0383; observations in tracks of two or more months 144 of 840
+circular shift: permuted coefficients mean 0.0311, 2.5-97.5% 0.0274-0.0352, max 0.0371; share >= observed 0.000
+within-month shuffle (stored): mean -0.0002, 2.5-97.5% -0.0095-0.0091, max |coef| 0.0154; share >= observed 0.000

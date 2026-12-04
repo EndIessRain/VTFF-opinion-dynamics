@@ -23,20 +23,37 @@ external_data/
 data/raw/
 results/full/
 
-# Figures and plotting code are not part of the public package (2026-10-05)
-figures/
+# Figure images are not tracked; the plotting code of the paper figures is (2026-12-04)
 *.png
 *.pdf
 *.svg
 *.jpg
 *.jpeg
+figures/*
+!figures/paper/
+!figures/style/
+figures/paper/*
+!figures/paper/*.py
+figures/paper/fig_bifurcation.py
+figures/paper/fig_pressure_valve.py
+figures/paper/make_compare.py
+figures/paper/table_images.py
+figures/style/*
+!figures/style/vtff_style.py
 scripts/experiments/temporal_validation/plot_temporal_results.py
 scripts/experiments/extended_baselines/plot_baseline_results.py
 
+# Behavioural experiment: scripts, questionnaire materials and AI responses are tracked;
+# the raw questionnaire export (personal fields) and superseded batches are not (2026-12-04)
+*.xlsx
+scripts/experiments/survey_validation/results_v3/
+scripts/experiments/survey_validation/results_v4/*
+!scripts/experiments/survey_validation/results_v4/survey_results_v4.json
+!scripts/experiments/survey_validation/results_v4/人类问卷/
+scripts/experiments/survey_validation/analyze_human_v4.py
+
 # Local-only material (2026-10-05)
 archive/
-scripts/experiments/survey_validation/
-*.xlsx
 
 # Exact duplicates of results/matrix/reddit2016_DW and reddit2016_HK
 results/matrix/2016_DW/
