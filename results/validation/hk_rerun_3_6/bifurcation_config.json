@@ -1,0 +1,35 @@
+{
+  "model": "src/vtff/model_v3_realdata.py",
+  "network": "Holme-Kim (networkx powerlaw_cluster_graph)",
+  "N": 1000,
+  "M": 4,
+  "p_triad": 0.3,
+  "steps": 500,
+  "x0": "clip(N(0.5, 0.15^2), 0, 1)",
+  "S": "U[0,1]",
+  "Omega": "Beta(2,2)",
+  "step_kw": {
+    "p_media": 0.3,
+    "G_signal": [
+      0.1,
+      0.9
+    ],
+    "lambda_tanh": 5.0,
+    "sigma_th": 0.06
+  },
+  "model_kw": {
+    "epsilon": 0.5,
+    "mu": 0.3,
+    "fission_interval": 10,
+    "min_cluster_size": 15,
+    "refractory_steps": 0,
+    "split_method": "kmeans"
+  },
+  "seeding": "network: networkx seed=seed; opinions/S/Omega: default_rng(seed+12345); dynamics: model rng(seed)",
+  "gamma": 0.185,
+  "seeds": [
+    1000,
+    1999
+  ],
+  "sample_every": 10
+}

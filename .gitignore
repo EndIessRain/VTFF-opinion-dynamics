@@ -69,3 +69,6 @@ docs/PRE_RELEASE_NOTES.md
 # Internal notes
 论文正文实验图表数据来源与复现审计.md
 docs/仓库整理记录.md
+
+# Resumable job checkpoints; the run-level tables next to them hold the same results (2026-12-04)
+results/validation/*/checkpoints/

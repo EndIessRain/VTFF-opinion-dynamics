@@ -10,7 +10,7 @@ Four-signature checklist (count of passed signatures):
     reddit2015_remap              DW: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1.01
     reddit2015_remap              FJ: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1.09
     reddit2015_remap              HK: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1.00
-    reddit2015_remap              HN: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 11.40
+    reddit2015_remap              HN: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 9.61
     reddit2015_remap              KB: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 22.95
     reddit2015_remap        Sasahara: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 526.32
     reddit2015_remap  Sasahara+field: 1/4   (t0 False, G/L True, bimodal False, vacuum False)   G/L meso 42.31
@@ -20,7 +20,7 @@ Four-signature checklist (count of passed signatures):
     reddit2016_remap              DW: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1.00
     reddit2016_remap              FJ: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1.05
     reddit2016_remap              HK: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1.01
-    reddit2016_remap              HN: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 11.11
+    reddit2016_remap              HN: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 9.14
     reddit2016_remap              KB: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 48.50
     reddit2016_remap        Sasahara: 0/4   (t0 False, G/L False, bimodal False, vacuum False)   G/L meso 1392.15
     reddit2016_remap  Sasahara+field: 1/4   (t0 False, G/L True, bimodal False, vacuum False)   G/L meso 37.36
