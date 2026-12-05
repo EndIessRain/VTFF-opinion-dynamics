@@ -4,7 +4,7 @@ Runs all nine models at gamma = 0.55 on
   reddit2015_remap  (2015 network, x0 from the common lr_skew mapping)
   reddit2016_remap  (2016 network, same mapping)
 and VTFF alone on the original reddit2016 input as a reference.
-Seeds: 20 per model (HN: 10, as in the other matrices). 500 steps.
+Seeds: 20 per model. 500 steps.
 Each run uses the repository runner `run_one` from
 scripts/experiments/topology_generalization/run_bluesky_backbone_matrix.py,
 so the metrics and the four-signature checklist are exactly the paper's.
@@ -76,7 +76,7 @@ def jobs(seeds: int, only: list[str] | None = None) -> list[dict]:
         if only:
             models = [m for m in models if m in only]
         for m in models:
-            for s in range(10 if m == "HN" else seeds):
+            for s in range(seeds):
                 out.append(dict(dataset=ds, model=m, seed=s, gamma=GAMMA, data_dir=str(folder)))
     return out
 

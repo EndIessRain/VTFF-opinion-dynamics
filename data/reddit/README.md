@@ -1,6 +1,6 @@
 # Reddit Data
 
-The Reddit experiments use the SNAP Reddit Hyperlink Network. Raw SNAP files are not redistributed here.
+The Reddit experiments use the SNAP Reddit Hyperlink Network.
 
 Download the following files from https://snap.stanford.edu/data/soc-RedditHyperlinks.html when rebuilding the processed inputs from scratch:
 

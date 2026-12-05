@@ -194,6 +194,31 @@ mpl.rcParams.update({
     "axes.unicode_minus": False,
 })
 
+
+# ---------- 误差棒帽与误差棒同色 ----------
+# matplotlib 3.10 起 errorbar 自己把帽的描边色设为 ecolor；更早的版本（如 3.9）帽的描边色
+# 取 rcParams["lines.markeredgecolor"]，在本样式里是白色，帽会看不见。这里统一成 3.10 的做法。
+def _caps_in_bar_color():
+    from matplotlib.axes import Axes
+    if tuple(int(v) for v in mpl.__version__.split(".")[:2]) >= (3, 10):
+        return
+    if getattr(Axes.errorbar, "_vtff_caps", False):
+        return
+    _errorbar = Axes.errorbar
+
+    def errorbar(self, *args, **kwargs):
+        container = _errorbar(self, *args, **kwargs)
+        for cap in container.lines[1]:
+            cap.set_markeredgecolor(cap.get_color())
+        return container
+
+    errorbar._vtff_caps = True
+    errorbar.__doc__ = _errorbar.__doc__
+    Axes.errorbar = errorbar
+
+
+_caps_in_bar_color()
+
 # ---------- 尺寸（英寸） ----------
 MM = 1 / 25.4
 SINGLE = (89 * MM, 62 * MM)       # 单栏

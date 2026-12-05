@@ -21,7 +21,7 @@ Some topology-only inputs initially contain only `node`, `source`, and `target`;
 
 ## Dataset notes
 
-- `reddit2015/` and `reddit2016/`: processed from the SNAP Reddit Hyperlink Network. Raw body/title TSV files are not redistributed.
+- `reddit2015/` and `reddit2016/`: processed from the SNAP Reddit Hyperlink Network (body and title TSV files, available from SNAP).
 - `covid/`: constructed from the public `covid-vax-stance` data; preparation code is under `scripts/data/`.
 - `bluesky2024/`: dense repost-and-quote interaction graph from POLITISKY24.
 - `bluesky2024_like/`: dense like-inclusive robustness graph.

@@ -30,7 +30,9 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+np.set_printoptions(legacy="1.25")  # NumPy scalars print as plain numbers in the text output
+
+REPO =os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 SV = os.path.join(REPO, "scripts", "experiments", "survey_validation")
 sys.path.insert(0, SV)
 import analyze_results_v4 as A  # noqa: E402  (to_int, to_letter, to_members, screen)

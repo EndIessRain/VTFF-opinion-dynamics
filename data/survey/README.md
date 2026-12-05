@@ -1,6 +1,6 @@
 # Scenario-based behavioural experiment: human responses
 
-`human_responses_anonymized.csv` holds the 55 responses to the online questionnaire (September 2026), exported from the survey platform. Personal fields of the export (IP address, submission time, source) were removed; no names or contact details were collected.
+`human_responses_anonymized.csv` holds the 55 responses to the online questionnaire (September 2026), exported from the survey platform. For each respondent it contains the response number, the completion time and the answers.
 
 Columns:
 

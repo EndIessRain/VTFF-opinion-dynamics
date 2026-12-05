@@ -56,7 +56,7 @@ reddit2015_remap       Baumann         valid=True  G/L_comp=       1.000 G/L_lou
 reddit2015_remap       DW              valid=False G/L_comp=       1.000 G/L_louvain=       1.007 C_comp=False C_louvain=False
 reddit2015_remap       FJ              valid=False G/L_comp=       1.000 G/L_louvain=       1.093 C_comp=False C_louvain=False
 reddit2015_remap       HK              valid=False G/L_comp=       1.000 G/L_louvain=       1.001 C_comp=False C_louvain=False
-reddit2015_remap       HN              valid=False G/L_comp=       1.025 G/L_louvain=       9.611 C_comp=False C_louvain=False
+reddit2015_remap       HN              valid=False G/L_comp=       1.019 G/L_louvain=       8.468 C_comp=False C_louvain=False
 reddit2015_remap       KB              valid=False G/L_comp=      22.948 G/L_louvain=      22.948 C_comp=False C_louvain=False
 reddit2015_remap       Sasahara        valid=False G/L_comp=     526.318 G/L_louvain=     526.318 C_comp=False C_louvain=False
 reddit2015_remap       Sasahara+field  valid=True  G/L_comp=       1.135 G/L_louvain=      42.310 C_comp=False C_louvain=True  <-- outcome differs

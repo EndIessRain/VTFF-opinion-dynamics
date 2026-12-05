@@ -1,9 +1,9 @@
 # Reference environment: conda env "vtff_env", Python 3.9.25 (Windows 10/11, x86-64).
 # Versions are pinned to that environment. See environment.yml.
 #
-# Do NOT install python-louvain ("community"). src/vtff/classical_models.py uses it
-# when present and otherwise computes community metrics on connected components;
-# the archived results were produced without it.
+# Community metrics of the baseline models are computed on connected components
+# (src/vtff/classical_models.py); python-louvain ("community") is therefore not part
+# of this environment.
 numpy==2.0.1
 scipy==1.13.1
 pandas==2.3.3
